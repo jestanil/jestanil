@@ -1,4 +1,4 @@
-<!-- This file shows at the top of github.com/anil281. The repository must be public and named exactly anil281. -->
+<!-- This file shows at the top of github.com/anil281. The repository must stay public and named exactly anil281. -->
 
 <a href="https://anil281.github.io">
   <picture>
@@ -7,27 +7,20 @@
   </picture>
 </a>
 
-## Welcome · స్వాగతం · स्वागत है
+<h3 align="center">I write the Apex behind the org, the components people click on, and the integrations that connect Salesforce to everything around it.</h3>
 
-I write the Apex behind the org, the components people click on, and the integrations that connect Salesforce to everything around it.
+<p align="center">
+  <a href="https://anil281.github.io/#apex"><img src="https://raw.githubusercontent.com/anil281/anil281/main/assets/card-apex.svg" width="260" alt="Apex: triggers and handler classes; Queueable, Batch and Scheduled jobs; SOQL and governor limits; test classes. Break a trigger."></a>
+  <a href="https://anil281.github.io/#lwc"><img src="https://raw.githubusercontent.com/anil281/anil281/main/assets/card-lwc.svg" width="260" alt="Lightning Web Components: reusable components; wire service and Apex calls; events between components; Lightning Data Service. Try a component."></a>
+  <a href="https://anil281.github.io/#integration"><img src="https://raw.githubusercontent.com/anil281/anil281/main/assets/card-integration.svg" width="260" alt="Integration: REST and SOAP APIs; Named Credentials and OAuth; Platform Events; bulk data loads. Send a message."></a>
+</p>
 
-| Apex | Lightning Web Components | Integration |
-| :-- | :-- | :-- |
-| Triggers and handler classes | Reusable components | REST and SOAP APIs |
-| Queueable, Batch and Scheduled jobs | Wire service and Apex calls | Named Credentials and OAuth |
-| SOQL and governor limits | Events between components | Platform Events |
-| Test classes | Lightning Data Service | Bulk data loads |
-
-### Try it instead of reading about it
-
-My site has a small working demo for each one:
-
-- [Break a trigger](https://anil281.github.io/#apex) by saving too many records at once
-- [Put your name on the welcome sign](https://anil281.github.io/#lwc) with a web component
-- [Send a message down the integration line](https://anil281.github.io/#integration), then take the other system offline
-
-**[Visit anil281.github.io](https://anil281.github.io)**
+<p align="center">
+  <a href="https://anil281.github.io"><img src="https://raw.githubusercontent.com/anil281/anil281/main/assets/welcome-sign.svg" width="520" alt="Welcome. Visit my site: anil281.github.io"></a>
+</p>
 
 <!-- Add your links here when you're ready:
-[LinkedIn](https://www.linkedin.com/in/...) · [Trailhead](https://www.salesforce.com/trailblazer/...)
+<p align="center"><a href="https://www.linkedin.com/in/...">LinkedIn</a> · <a href="https://www.salesforce.com/trailblazer/...">Trailhead</a></p>
 -->
+
+<a href="https://anil281.github.io/#contact"><img src="https://raw.githubusercontent.com/anil281/anil281/main/assets/sunset-lake.svg" width="100%" alt="Thanks for stopping by. Come and say hello about Salesforce any time."></a>
